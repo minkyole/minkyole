@@ -23,11 +23,11 @@ C / C++로 시스템 프로그래밍과 그래픽스 기초를 다졌습니다.
 | 프로젝트 | 내용 |
 |---|---|
 | [cub3d](https://github.com/minkyole/cub3d) | 레이 캐스팅 기반 1인칭 3D 미로 렌더러 (C) |
-| minishell | bash와 비슷한 셸: 파싱, 파이프, 리다이렉션, 시그널 (C) |
-| philosophers | 식사하는 철학자 문제: 스레드, 뮤텍스 동기화 (C) |
-| pipex | 파이프와 프로세스로 셸 파이프라인 재현 (C) |
-| push_swap | 스택 두 개와 제한된 연산으로 정렬 알고리즘 구현 (C) |
-| so_long | MiniLibX 기반 2D 게임 (C) |
+| [minishell](https://github.com/minkyole/minishell) | bash와 비슷한 셸: 파싱, 파이프, 리다이렉션, 시그널 (C) |
+| [philosophers](https://github.com/minkyole/philosophers) | 식사하는 철학자 문제: 스레드, 뮤텍스 동기화 (C) |
+| [pipex](https://github.com/minkyole/pipex) | 파이프와 프로세스로 셸 파이프라인 재현 (C) |
+| [push_swap](https://github.com/minkyole/push_swap) | 스택 두 개와 제한된 연산으로 정렬 알고리즘 구현 (C) |
+| [so_long](https://github.com/minkyole/so_long) | MiniLibX 기반 2D 게임 (C) |
 | ft_transcendence | 실시간 웹 Pong 게임 서비스 |
 
 ### 🎮 Other Projects
