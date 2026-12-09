@@ -28,7 +28,7 @@ C / C++로 시스템 프로그래밍과 그래픽스 기초를 다졌습니다.
 | [pipex](https://github.com/minkyole/pipex) | 파이프와 프로세스로 셸 파이프라인 재현 (C) |
 | [push_swap](https://github.com/minkyole/push_swap) | 스택 두 개와 제한된 연산으로 정렬 알고리즘 구현 (C) |
 | [so_long](https://github.com/minkyole/so_long) | MiniLibX 기반 2D 게임 (C) |
-| CPP Modules | C++98 객체지향(상속, 다형성, 예외, 캐스팅)과 템플릿 · STL (Module 00~09) |
+| [CPP Modules](https://github.com/minkyole/cpp) | C++98 객체지향(상속, 다형성, 예외, 캐스팅)과 템플릿 · STL (Module 00~09) |
 | ft_transcendence | 실시간 웹 Pong 게임 서비스 |
 
 ### 🎮 Other Projects
